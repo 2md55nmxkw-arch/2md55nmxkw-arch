@@ -11,15 +11,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-happy-light.webp">
-    <img src="./assets/teto/banner-happy.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, sparkling: she has just been fed">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-light.webp">
+    <img src="./assets/teto/banner.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her">
   </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-2bf6e54.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-a97a09e.svg"><img src="./assets/teto/dialogue-dark-2bf6e54.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 3 days ago. The Cmdr panel again, probably. 9 days in a row. Somebody is on a roll. / @2md55nmxkw-arch brought a baguette. You may stay."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-7bae151.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-2ebe618.svg"><img src="./assets/teto/dialogue-dark-7bae151.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 4 days ago. The Cmdr panel again, probably. 24 contributions this week. / @2md55nmxkw-arch brought a baguette. You may stay."></picture>
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-99bc3eb.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-904fc64.svg"><img src="./assets/teto/activity-dark-99bc3eb.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-d0dd5b6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-50d5364.svg"><img src="./assets/teto/activity-dark-d0dd5b6.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
 </p>
 
 <p>
