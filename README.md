@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-7bae151.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-2ebe618.svg"><img src="./assets/teto/dialogue-dark-7bae151.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 4 days ago. The Cmdr panel again, probably. 24 contributions this week. / @2md55nmxkw-arch brought a baguette. You may stay."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-b5e6a20.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-2df4004.svg"><img src="./assets/teto/dialogue-dark-b5e6a20.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 5 days ago. The Cmdr panel again, probably. 23 contributions this week. / @2md55nmxkw-arch brought a baguette. You may stay."></picture>
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-d0dd5b6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-50d5364.svg"><img src="./assets/teto/activity-dark-d0dd5b6.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-ae7cb3c.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-26ce686.svg"><img src="./assets/teto/activity-dark-ae7cb3c.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
 </p>
 
 <p>
