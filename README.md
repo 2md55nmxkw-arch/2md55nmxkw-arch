@@ -11,23 +11,23 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-light.webp">
-    <img src="./assets/teto/banner.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-snow-light.webp">
+    <img src="./assets/teto/banner-snow.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, snow falling">
   </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-b5e6a20.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-2df4004.svg"><img src="./assets/teto/dialogue-dark-b5e6a20.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 5 days ago. The Cmdr panel again, probably. 23 contributions this week. / @2md55nmxkw-arch brought a baguette. You may stay."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-10aa8fb.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-f24fe6b.svg"><img src="./assets/teto/dialogue-dark-10aa8fb.svg" width="100%" height="118" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, a week ago. The Cmdr panel again, probably. 4 quiet days in a row. I'm starting to worry. / Day 4 with no bread. My drills are starting to droop."></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-b7b7a81.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-b7b7a81.svg"><img src="./assets/teto/btn-feed-dark-b7b7a81.svg" height="32" alt="Feed her a baguette"></picture></a>
+  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-42492f9.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-42492f9.svg"><img src="./assets/teto/btn-feed-dark-42492f9.svg" height="32" alt="Feed her a baguette"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cnews&body=Teto%2C+what%27s+new%3F%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-news-dark-9f92784.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-news-light-8446a60.svg"><img src="./assets/teto/btn-news-dark-9f92784.svg" height="32" alt="What's new?"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cpoke&body=%2Apoke%2A%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-poke-dark-2051f74.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-poke-light-76e2354.svg"><img src="./assets/teto/btn-poke-dark-2051f74.svg" height="32" alt="Poke"></picture></a>
   <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-de62029.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-fce98ab.svg"><img src="./assets/teto/counter-dark-de62029.svg" width="100%" height="40" alt="8 baguettes so far · the last one came from @2md55nmxkw-arch; 17 more and she sings"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-af930fb.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-48e629a.svg"><img src="./assets/teto/counter-dark-af930fb.svg" width="100%" height="40" alt="8 baguettes so far · she hasn't eaten for 4 days; 17 more and she sings"></picture>
   <br>
   <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 7 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-a9719b1.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-07b719d.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-a9719b1.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 7 baguettes"></picture></a>
   <a href="https://github.com/RATWareLua" title="@RATWareLua fed her"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-ratwarelua-dark-332062b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-ratwarelua-light-e59a962.svg"><img src="./assets/teto/guest-ratwarelua-dark-332062b.svg" height="38" alt="@RATWareLua fed her"></picture></a>
@@ -38,8 +38,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/2md55nmxkw-arch/tzar-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-tzar-hub-dark-efde128.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-tzar-hub-light-c2a995f.svg"><img src="./assets/teto/row-tzar-hub-dark-efde128.svg" width="100%" height="84" alt="tzar-hub: Roblox script hub, keyless and open source, with an in-game command panel (Luau, 0 stars)"></picture></a><br>
-  <a href="https://github.com/2md55nmxkw-arch/kimera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-kimera-dark-0b99dbd.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-kimera-light-55ab8d6.svg"><img src="./assets/teto/row-kimera-dark-0b99dbd.svg" width="100%" height="84" alt="kimera: Browser art piece with Kasane Teto: one body, three skins, a revolving stage (TypeScript, 0 stars)"></picture></a><br>
+  <a href="https://github.com/2md55nmxkw-arch/tzar-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-tzar-hub-dark-c635365.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-tzar-hub-light-eb3b263.svg"><img src="./assets/teto/row-tzar-hub-dark-c635365.svg" width="100%" height="84" alt="tzar-hub: Roblox script hub, keyless and open source, with an in-game command panel (Luau, 0 stars)"></picture></a><br>
+  <a href="https://github.com/2md55nmxkw-arch/kimera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-kimera-dark-025367e.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-kimera-light-9dd336c.svg"><img src="./assets/teto/row-kimera-dark-025367e.svg" width="100%" height="84" alt="kimera: Browser art piece with Kasane Teto: one body, three skins, a revolving stage (TypeScript, 0 stars)"></picture></a><br>
   <a href="https://github.com/2md55nmxkw-arch/endfield-il2dump"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-endfield-il2dump-dark-0f7515b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-endfield-il2dump-light-10948c5.svg"><img src="./assets/teto/row-endfield-il2dump-dark-0f7515b.svg" width="100%" height="84" alt="endfield-il2dump: Offline IL2CPP metadata dumper for Unity x64, no injection needed (C++, 2 stars, archived)"></picture></a><br>
   <a href="https://github.com/2md55nmxkw-arch/Loliland-ModLoader"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-loliland-modloader-dark-15a2779.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-loliland-modloader-light-1fafbe5.svg"><img src="./assets/teto/row-loliland-modloader-dark-15a2779.svg" width="100%" height="84" alt="Loliland-ModLoader: Windows loader for a local mod workflow on launcher builds (C++, 1 stars, archived)"></picture></a>
 </p>
@@ -49,7 +49,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-ae7cb3c.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-26ce686.svg"><img src="./assets/teto/activity-dark-ae7cb3c.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-863cf5e.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-b780b5f.svg"><img src="./assets/teto/activity-dark-863cf5e.svg" width="100%" height="66" alt="195 contributions in the last 12 weeks"></picture>
 </p>
 
 <p>
