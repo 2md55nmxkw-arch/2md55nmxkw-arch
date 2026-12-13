@@ -1,19 +1,19 @@
 {
-  "baguettes": 8,
+  "baguettes": 9,
   "last_feeder": "2md55nmxkw-arch",
-  "reply": "@2md55nmxkw-arch brought a baguette. You may stay.",
+  "reply": "Finally! 15 days, @2md55nmxkw-arch. I was fading away.",
   "last_event": {
     "action": "feed",
     "user": "2md55nmxkw-arch",
-    "at": "2026-11-27T16:05:41Z"
+    "at": "2026-12-13T11:15:05Z"
   },
-  "events": 9,
-  "last_fed_at": "2026-11-27T16:05:41Z",
+  "events": 10,
+  "last_fed_at": "2026-12-13T11:15:05Z",
   "guests": [
     {
       "user": "2md55nmxkw-arch",
       "action": "feed",
-      "at": "2026-11-27T16:05:41Z"
+      "at": "2026-12-13T11:15:05Z"
     },
     {
       "user": "RATWareLua",
@@ -22,7 +22,7 @@
     }
   ],
   "feeders": {
-    "2md55nmxkw-arch": 7,
+    "2md55nmxkw-arch": 8,
     "RATWareLua": 1
   }
 }

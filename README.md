@@ -11,25 +11,25 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-snow-light.webp">
-    <img src="./assets/teto/banner-snow.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, snow falling">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-happy-light.webp">
+    <img src="./assets/teto/banner-happy.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, sparkling: she has just been fed">
   </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-9e8a8a2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-acac125.svg"><img src="./assets/teto/dialogue-dark-9e8a8a2.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 2 weeks ago. The Cmdr panel again, probably. 6 contributions this week. / 15 days without a baguette. I'm counting."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-39076b6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-f16b923.svg"><img src="./assets/teto/dialogue-dark-39076b6.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 2 weeks ago. The Cmdr panel again, probably. 6 contributions this week. / Finally! 15 days, @2md55nmxkw-arch. I was fading away."></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-42492f9.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-42492f9.svg"><img src="./assets/teto/btn-feed-dark-42492f9.svg" height="32" alt="Feed her a baguette"></picture></a>
+  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-b7b7a81.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-b7b7a81.svg"><img src="./assets/teto/btn-feed-dark-b7b7a81.svg" height="32" alt="Feed her a baguette"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cnews&body=Teto%2C+what%27s+new%3F%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-news-dark-9f92784.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-news-light-8446a60.svg"><img src="./assets/teto/btn-news-dark-9f92784.svg" height="32" alt="What's new?"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cpoke&body=%2Apoke%2A%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-poke-dark-2051f74.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-poke-light-76e2354.svg"><img src="./assets/teto/btn-poke-dark-2051f74.svg" height="32" alt="Poke"></picture></a>
   <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-3ab7e66.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-7a1366c.svg"><img src="./assets/teto/counter-dark-3ab7e66.svg" width="100%" height="40" alt="8 baguettes so far · she hasn't eaten for 15 days; 17 more and she sings"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-8a86233.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-2671582.svg"><img src="./assets/teto/counter-dark-8a86233.svg" width="100%" height="40" alt="9 baguettes so far · the last one came from @2md55nmxkw-arch; 16 more and she sings"></picture>
   <br>
-  <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 7 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-a9719b1.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-07b719d.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-a9719b1.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 7 baguettes"></picture></a>
+  <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 8 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-2dfe85e.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 8 baguettes"></picture></a>
   <a href="https://github.com/RATWareLua" title="@RATWareLua fed her"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-ratwarelua-dark-332062b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-ratwarelua-light-e59a962.svg"><img src="./assets/teto/guest-ratwarelua-dark-332062b.svg" height="38" alt="@RATWareLua fed her"></picture></a>
 </p>
 
