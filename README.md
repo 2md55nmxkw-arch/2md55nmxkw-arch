@@ -11,10 +11,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-happy-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-happy-light.webp">
-    <img src="./assets/teto/banner-happy.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, sparkling: she has just been fed">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-snow-light.webp">
+    <img src="./assets/teto/banner-snow.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, snow falling">
   </picture>
 </p>
 
@@ -49,7 +49,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-967221b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-d07ff94.svg"><img src="./assets/teto/activity-dark-967221b.svg" width="100%" height="66" alt="197 contributions in the last 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-412411a.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-891512b.svg"><img src="./assets/teto/activity-dark-412411a.svg" width="100%" height="66" alt="197 contributions in the last 12 weeks"></picture>
 </p>
 
 <p>
