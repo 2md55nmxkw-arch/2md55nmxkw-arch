@@ -1,26 +1,15 @@
-"""Fetch the numbers the README shows and write teto/data.json.
-
-    GITHUB_TOKEN=... LOGIN=2md55nmxkw-arch python teto/fetch.py
-
-Public data only: stars, primary language, last push and archived state of the configured projects,
-languages by code size across the owner's public non-fork repos, contributions per day for
-the last 12 weeks. It also fetches the avatar of any guest in state.json that has none cached,
-and recounts who fed Teto how many times from the "teto|feed" issues (state.json "feeders"):
-interact.py adds one per baguette, this makes the tally exact again whatever happened in between.
-"""
+"""Refresh only aggregate contribution counts and Teto's public issue tally and avatars."""
 import datetime as dt
 import json
 import os
 import re
+import sys
 import urllib.request
 
 from lib import LOGIN, avatar_file, fetch_avatar, load_json, prune_avatars, save_json, top_feeder
 
 QUERY = """
 query($login: String!) { user(login: $login) {
-  repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
-    nodes { name isArchived stargazerCount pushedAt primaryLanguage { name }
-      languages(first: 12, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name } } } } }
   contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount } } } }
 } }"""
 
@@ -71,37 +60,28 @@ def feeders(token, owner, name):
 
 def main():
     cfg = load_json("config.json")
-    user = gql(os.environ["GITHUB_TOKEN"], os.environ.get("LOGIN") or cfg["owner"])
-    nodes = {n["name"]: n for n in user["repositories"]["nodes"]}
-
-    repos = {}
-    for p in cfg["projects"]:
-        n = nodes.get(p["repo"])
-        if n:
-            repos[p["repo"]] = {"stars": n["stargazerCount"], "language": (n["primaryLanguage"] or {}).get("name"),
-                                "pushedAt": n["pushedAt"], "archived": n["isArchived"]}
-
-    sizes = {}
-    skip = {r.lower() for r in cfg.get("languages_exclude_repos", [])}
-    for n in nodes.values():
-        if n["isArchived"] or n["name"].lower() in skip:
-            continue
-        for e in n["languages"]["edges"]:
-            sizes[e["node"]["name"]] = sizes.get(e["node"]["name"], 0) + e["size"]
-    total = sum(sizes.values()) or 1
-    top = sorted(sizes.items(), key=lambda kv: -kv[1])[: cfg.get("languages_top", 5)]
-    languages = [[name, max(1, round(size * 100 / total))] for name, size in top]
-
-    days = [d for w in user["contributionsCollection"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
-    week = sum(d["contributionCount"] for d in days[-7:])
-
-    old = load_json("data.json", {})
-    data = {"generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "repos": repos or old.get("repos", {}), "languages": languages or old.get("languages", []),
-            "week_contributions": week,
-            "activity": [d["contributionCount"] for d in days[-84:]]}  # oldest first, today last
+    # No repository metadata. A failed refresh must clear yesterday's numbers.
+    data = {}
+    try:
+        user = gql(os.environ["GITHUB_TOKEN"], cfg["owner"])
+        calendar = user["contributionsCollection"]["contributionCalendar"]
+        days = [d for w in calendar["weeks"] for d in w["contributionDays"]][-84:]
+        today = dt.datetime.now(dt.timezone.utc).date()
+        dates = [(today - dt.timedelta(days=i)).isoformat() for i in range(83, -1, -1)]
+        if [d["date"] for d in days] == dates:
+            counts = [d["contributionCount"] for d in days]
+            if any(type(n) is not int or n < 0 for n in counts):
+                raise ValueError("Invalid daily count")
+            data = {"through": dates[-1],
+                    "week_contributions": sum(counts[-7:]), "activity": counts}
+    except (Exception, SystemExit) as exc:
+        print(f"Activity unavailable ({type(exc).__name__})")
+    if not data:
+        print("::warning::Omitting activity because no current calendar was returned.")
     save_json("data.json", data)
-    print(json.dumps(data))
+
+    if "--activity-only" in sys.argv:
+        return
 
     state = load_json("state.json") or {}
     tally = feeders(os.environ["GITHUB_TOKEN"], cfg["owner"], cfg["repo"])

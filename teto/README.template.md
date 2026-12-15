@@ -23,24 +23,6 @@
   {{counter}}{{guests}}
 </p>
 
-<p>
-  {{sep_projects}}
-</p>
-
-<p>
-  {{rows}}
-</p>
-
-{{activity_section}}<p>
-  {{sep_stack}}
-</p>
-
-<p>
-  {{stack}}
-  <br>
-  {{legend}}
-</p>
-
-<p align="center">
+{{activity_section}}<p align="center">
   {{footer}}
 </p>

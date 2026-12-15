@@ -3,40 +3,9 @@
   "repo": "2md55nmxkw-arch",
   "name": "2md55.arch",
   "intro": "This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had.",
-  "projects": [
-    {
-      "repo": "tzar-hub",
-      "description": "Roblox script hub, keyless and open source, with an in-game command panel",
-      "flavor": "The Cmdr panel again, probably."
-    },
-    {
-      "repo": "kimera",
-      "description": "Browser art piece with Kasane Teto: one body, three skins, a revolving stage",
-      "flavor": "Another skin for the same body, probably."
-    },
-    {
-      "repo": "endfield-il2dump",
-      "description": "Offline IL2CPP metadata dumper for Unity x64, no injection needed",
-      "flavor": "More metadata, more structs."
-    },
-    {
-      "repo": "LuauEmu",
-      "description": "Runs Luau scripts outside Roblox on Lune, with a live Instance tree",
-      "flavor": "The emulator lives!"
-    },
-    {
-      "repo": "Loliland-ModLoader",
-      "description": "Windows loader for a local mod workflow on launcher builds",
-      "flavor": "Mods, mods, mods."
-    }
-  ],
-  "languages_exclude_repos": ["2md55nmxkw-arch"],
-  "languages_top": 5,
   "hungry_after_days": 3,
   "guests_shown": 8,
   "milestone_every": 10,
   "sing_after": 25,
-  "fresh_days": 7,
-  "big_day": 30,
   "credits": "Kasane Teto © TWINDRILL · banner rendered with canvas + ffmpeg · Teto replies in about a minute"
 }

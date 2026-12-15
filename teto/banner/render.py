@@ -1,14 +1,14 @@
-"""Animated README banner: keyed Teto loop between floating project cards.
+"""Animated README banner: keyed Teto loop between floating interaction cards.
 One set of frames per mood or season and GitHub theme:
 
-    banner            everyday                banner-light
-    banner-hungry     no glow, pale Teto      banner-hungry-light
-    banner-happy      sparkles, just fed      banner-happy-light
-    banner-birthday   confetti (April 1)      banner-birthday-light
-    banner-snow       snow (December)         banner-snow-light
-    banner-sakura     petals (end of March)   banner-sakura-light
+    banner-teto       everyday                banner-teto-light
+    banner-teto-hungry     no glow, pale Teto      banner-teto-hungry-light
+    banner-teto-happy      sparkles, just fed      banner-teto-happy-light
+    banner-teto-birthday   confetti (April 1)      banner-teto-birthday-light
+    banner-teto-snow       snow (December)         banner-teto-snow-light
+    banner-teto-sakura     petals (end of March)   banner-teto-sakura-light
 
-and <out_dir>/social/*.png: 1280x640 cards for the repositories' social previews
+and <out_dir>/social/social.png: a 1280x640 preview for the profile
 (Settings -> Social preview; GitHub has no API for uploading them).
 
 usage: python teto/banner/render.py <looped_frames_dir> <out_dir>      -> <out_dir>/<name>/b000.png ...
@@ -84,32 +84,20 @@ def rgb(hex_):
 
 # ---------------- data ----------------
 cfg = json.loads((TETO / "config.json").read_text())
-data = json.loads((TETO / "data.json").read_text())
-# card text is shorter than the README description; a project without an entry gets its config description, cut to fit
-SHORT = {"tzar-hub": "Roblox script hub · keyless", "kimera": "Teto in three skins · browser art", "endfield-il2dump": "offline IL2CPP metadata dumper",
-         "LuauEmu": "Luau emulator outside Roblox", "Loliland-ModLoader": "mod loader for builds"}
-# cards that only ever sit out of focus in the back: (text, language, stars)
-EXTRA = {"tzar-admin": ("in-game command panel", "Luau", 0), "WindUI": ("UI library fork · markdown", "Lua", 1)}
-RANK = [n for n, _ in data["languages"]]  # a language wears the same ramp step as in the README's stack bar
-
-# Projects that GitHub still returns, in config order (the README's rule). The first two are in
-# focus: big enough to read at README size and flush with the column's edges, so the banner is
-# as wide as the project list under it. The rest, then EXTRA, are out-of-focus shapes behind.
-present = [p["repo"] for p in cfg["projects"] if p["repo"] in data["repos"]] or [p["repo"] for p in cfg["projects"]]
+# Banners outlive a daily refresh. Keep them independent of repository data.
+CARDS = {
+    "Feed Teto": ("One baguette, please!", "Feed her a baguette"),
+    "Ask Teto": ("Catch up on the latest activity.", "What's new?"),
+    "Poke": ("Still here!", "Poke"),
+    "0401": ("April 1", "Birthday"),
+    "Baguette": ("Fresh from the oven", "Feed"),
+    "Encore": ("One more song?", "Sing"),
+}
 # (x, y, scale, blur, opacity, amplitude, phase)
 FOCUS = [(0, 104, 1.5, 0, 1.0, 7, 0.0), (1050, 172, 1.5, 0, 1.0, 7, 0.5)]
 BACK = [(286, 14, 0.9, 5, 0.6, 5, 0.25), (1000, 336, 0.9, 5, 0.6, 5, 0.75), (1030, 22, 0.8, 7, 0.5, 4, 0.1), (236, 318, 0.8, 7, 0.5, 4, 0.6)]
-behind = (present[2:] + [n for n in EXTRA if n not in present])[:len(BACK)]
-LAYOUT = sorted(zip(behind, BACK), key=lambda c: -c[1][3]) + list(zip(present[:2], FOCUS))  # most blurred first
-
-
-def info(name):
-    """(card text, language, stars)"""
-    if name in data["repos"]:
-        r = data["repos"][name]
-        text = SHORT.get(name) or next((p["description"] for p in cfg["projects"] if p["repo"] == name), "")
-        return text, r.get("language") or "—", r.get("stars", 0)
-    return EXTRA.get(name) or (SHORT.get(name, ""), "—", 0)
+front, behind = list(CARDS)[:2], list(CARDS)[2:]
+LAYOUT = sorted(zip(behind, BACK), key=lambda c: -c[1][3]) + list(zip(front, FOCUS))
 
 
 def star(dr, cx, cy, r, fill):
@@ -122,9 +110,9 @@ def star(dr, cx, cy, r, fill):
 
 
 def card(name, sc, th, look):
-    text, lang, stars = info(name)
+    text, label = CARDS[name]
     title, ink = rgb(th["fg"]) + (255,), rgb(th["fgMuted"]) + (255,)
-    dot = rgb(th["ramp"][min(RANK.index(lang), len(th["ramp"]) - 1)] if lang in RANK else th["rest"]) + (255,)
+    dot = rgb(th["ramp"][0]) + (255,)
     cw, ch = int(300 * sc * S), int(96 * sc * S)
     im = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
     dr = ImageDraw.Draw(im)
@@ -140,11 +128,8 @@ def card(name, sc, th, look):
     rr = int(5 * sc * S)
     dr.ellipse([pad, y + rr // 2, pad + 2 * rr, y + rr // 2 + 2 * rr], fill=dot)
     f = font(500, 12 * sc)
-    dr.text((pad + 3 * rr, y - int(sc * S)), lang, font=f, fill=ink)
-    st = str(stars)
-    tw = dr.textlength(st, font=f)
-    dr.text((cw - pad - tw, y - int(sc * S)), st, font=f, fill=ink)
-    star(dr, cw - pad - tw - int(10 * sc * S), y + int(7 * sc * S), int(5.5 * sc * S), ink)
+    dr.text((pad + 3 * rr, y - int(sc * S)), label, font=f, fill=ink)
+    star(dr, cw - pad - int(6 * sc * S), y + int(7 * sc * S), int(5.5 * sc * S), ink)
     return im
 
 
@@ -277,7 +262,7 @@ for theme, look in LOOK.items():
         a = np.clip(GLOW * look["glow_a"] * feel["glow"], 0, 1)
         bg = canvas + a[..., None] * (np.array(look["glow"], np.float32) - canvas) + GRAIN[..., None] * min(1.0, feel["glow"])
         background = Image.fromarray(np.clip(bg, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
-        name = "banner" + (f"-{mood}" if mood else "") + ("-light" if theme == "light" else "")
+        name = "banner-teto" + (f"-{mood}" if mood else "") + ("-light" if theme == "light" else "")
         scenes[name] = (theme, look, feel, canvas, background, sprites)
         os.makedirs(os.path.join(OUT_DIR, name), exist_ok=True)
 
@@ -337,9 +322,8 @@ def wrapped(dr, text, f, max_w, max_lines):
     return lines
 
 
-def social(path, idx, label, title, text, lang):
-    """Dark card: the profile's project line, the name, what it is, the language (or the language
-    bar for the profile itself), 0401, and Teto on the right. One theme only: a social preview is one image."""
+def social(path, label, title, text):
+    """A profile preview without repository data or statistics."""
     th, look = THEMES["dark"], LOOK["dark"]
     canvas = np.array(rgb(th["canvas"]), np.float32)
     sy, sx = np.mgrid[0:SH * S, 0:SW * S].astype(np.float32)
@@ -358,11 +342,7 @@ def social(path, idx, label, title, text, lang):
     dr = ImageDraw.Draw(im)
     fg, ink, red = rgb(th["fg"]) + (255,), rgb(th["fgMuted"]) + (255,), rgb(th["teto"]) + (255,)
     x0, room = 80 * S, 520 * S  # the text column ends where Teto's hands begin
-    x = x0
-    if idx:
-        dr.text((x, 92 * S), idx, font=font("mono", 20), fill=red)
-        x += dr.textlength(idx, font=font("mono", 20)) + 14 * S
-    spaced(dr, x, 95 * S, label, font(600, 16), ink, 2.6)
+    spaced(dr, x0, 95 * S, label, font(600, 16), ink, 2.6)
     size = 76
     while size > 44 and dr.textlength(title, font=font(600, size)) > room:
         size -= 2
@@ -371,33 +351,15 @@ def social(path, idx, label, title, text, lang):
     for line in wrapped(dr, text, font(400, 30), room, 3):
         dr.text((x0, y), line, font=font(400, 30), fill=ink)
         y += 42 * S
-    y = 462 * S
-    if lang:
-        colour = rgb(th["ramp"][min(RANK.index(lang), len(th["ramp"]) - 1)] if lang in RANK else th["rest"]) + (255,)
-        dr.ellipse([x0, y + 6 * S, x0 + 18 * S, y + 24 * S], fill=colour)
-        dr.text((x0 + 30 * S, y), lang, font=font(500, 24), fill=ink)
-    else:  # the profile: its languages as the README's stack bar
-        bx, total = x0, sum(pct for _, pct in data["languages"]) or 1
-        for i, (_, pct) in enumerate(data["languages"]):
-            w = 420 * S * pct / total
-            dr.rounded_rectangle([bx, y + 10 * S, bx + max(w - 3 * S, S), y + 20 * S], 5 * S, fill=rgb(th["ramp"][min(i, len(th["ramp"]) - 1)]) + (255,))
-            bx += w
     spaced(dr, x0, 528 * S, "0401", font("stencil", 52), red, 3)
-    im.convert("RGB").resize((SW, SH), Image.LANCZOS).save(os.path.join(OUT_DIR, "social", os.path.basename(path_for(idx, title))), optimize=True)
-
-
-def path_for(idx, title):
-    return "social.png" if not idx else "social-" + "".join(c if c.isalnum() else "-" for c in title.lower()).strip("-") + ".png"
+    im.convert("RGB").resize((SW, SH), Image.LANCZOS).save(os.path.join(OUT_DIR, "social", "social.png"), optimize=True)
 
 
 if ONLY is None or ONLY == 30:
     os.makedirs(os.path.join(OUT_DIR, "social"), exist_ok=True)
     owner = cfg.get("name") or cfg["owner"]
     about = cfg["intro"].split(". ", 1)[-1]  # the intro without its "This is ..." opening
-    social(files[30], "", "GITHUB PROFILE", owner, about, None)
-    for i, name in enumerate(present):
-        text = next(p["description"] for p in cfg["projects"] if p["repo"] == name)
-        social(files[30], f"{i + 1:02d}", f"{owner} · PROJECT".upper(), name, text, info(name)[1])
+    social(files[30], "GITHUB PROFILE", owner, about)
 
 for t, path in enumerate(files):
     if ONLY is not None and t != ONLY:

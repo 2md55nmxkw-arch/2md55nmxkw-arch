@@ -11,15 +11,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-snow-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-snow-light.webp">
-    <img src="./assets/teto/banner-snow.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, project cards floating around her, snow falling">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-snow-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-snow-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-teto-snow-light.webp">
+    <img src="./assets/teto/banner-teto-snow.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, interaction cards floating around her, snow falling">
   </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-1c2a65a.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-2c9f08d.svg"><img src="./assets/teto/dialogue-dark-1c2a65a.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / Latest push went to tzar-hub, 2 weeks ago. The Cmdr panel again, probably. 7 contributions this week. / Finally! 15 days, @2md55nmxkw-arch. I was fading away."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-5771ee6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-3e48874.svg"><img src="./assets/teto/dialogue-dark-5771ee6.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / I'm on baguette duty. Feed me, poke me, or ask me for news! / One baguette at a time. That's how you get me to sing!"></picture>
 </p>
 
 <p align="center">
@@ -31,40 +31,6 @@
   <br>
   <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 8 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-2dfe85e.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 8 baguettes"></picture></a>
   <a href="https://github.com/RATWareLua" title="@RATWareLua fed her"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-ratwarelua-dark-332062b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-ratwarelua-light-e59a962.svg"><img src="./assets/teto/guest-ratwarelua-dark-332062b.svg" height="38" alt="@RATWareLua fed her"></picture></a>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-projects-dark-b85b940.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-projects-light-8d6cf98.svg"><img src="./assets/teto/sep-projects-dark-b85b940.svg" width="100%" height="56" alt="Projects"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/2md55nmxkw-arch/tzar-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-tzar-hub-dark-c635365.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-tzar-hub-light-eb3b263.svg"><img src="./assets/teto/row-tzar-hub-dark-c635365.svg" width="100%" height="84" alt="tzar-hub: Roblox script hub, keyless and open source, with an in-game command panel (Luau, 0 stars)"></picture></a><br>
-  <a href="https://github.com/2md55nmxkw-arch/kimera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-kimera-dark-025367e.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-kimera-light-9dd336c.svg"><img src="./assets/teto/row-kimera-dark-025367e.svg" width="100%" height="84" alt="kimera: Browser art piece with Kasane Teto: one body, three skins, a revolving stage (TypeScript, 0 stars)"></picture></a><br>
-  <a href="https://github.com/2md55nmxkw-arch/endfield-il2dump"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-endfield-il2dump-dark-0f7515b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-endfield-il2dump-light-10948c5.svg"><img src="./assets/teto/row-endfield-il2dump-dark-0f7515b.svg" width="100%" height="84" alt="endfield-il2dump: Offline IL2CPP metadata dumper for Unity x64, no injection needed (C++, 2 stars, archived)"></picture></a><br>
-  <a href="https://github.com/2md55nmxkw-arch/Loliland-ModLoader"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/row-loliland-modloader-dark-15a2779.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/row-loliland-modloader-light-1fafbe5.svg"><img src="./assets/teto/row-loliland-modloader-dark-15a2779.svg" width="100%" height="84" alt="Loliland-ModLoader: Windows loader for a local mod workflow on launcher builds (C++, 1 stars, archived)"></picture></a>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-336da17.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-7ef8591.svg"><img src="./assets/teto/sep-activity-dark-336da17.svg" width="100%" height="34" alt="Activity"></picture>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-412411a.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-891512b.svg"><img src="./assets/teto/activity-dark-412411a.svg" width="100%" height="66" alt="197 contributions in the last 12 weeks"></picture>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-stack-dark-14e5a58.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-stack-light-c195193.svg"><img src="./assets/teto/sep-stack-dark-14e5a58.svg" width="100%" height="56" alt="Stack"></picture>
-</p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/stack-dark-54455df.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/stack-light-938e610.svg"><img src="./assets/teto/stack-dark-54455df.svg" width="100%" height="44" alt="Luau 46%, TypeScript 23%, Lua 18%, CSS 5%, JavaScript 4%, Other 4%"></picture>
-  <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-luau-dark-296eabe.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-luau-light-f4538df.svg"><img src="./assets/teto/chip-luau-dark-296eabe.svg" height="22" alt="Luau 46%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-typescript-dark-332d49e.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-typescript-light-0fefee4.svg"><img src="./assets/teto/chip-typescript-dark-332d49e.svg" height="22" alt="TypeScript 23%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-lua-dark-f2db4f5.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-lua-light-876f143.svg"><img src="./assets/teto/chip-lua-dark-f2db4f5.svg" height="22" alt="Lua 18%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-css-dark-025a818.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-css-light-b6b04e9.svg"><img src="./assets/teto/chip-css-dark-025a818.svg" height="22" alt="CSS 5%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-javascript-dark-a659bd6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-javascript-light-9321b74.svg"><img src="./assets/teto/chip-javascript-dark-a659bd6.svg" height="22" alt="JavaScript 4%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/chip-other-dark-abb9cf6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/chip-other-light-bb7d9c1.svg"><img src="./assets/teto/chip-other-dark-abb9cf6.svg" height="22" alt="Other 4%"></picture>
 </p>
 
 <p align="center">

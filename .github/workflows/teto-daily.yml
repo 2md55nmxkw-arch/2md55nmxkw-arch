@@ -1,5 +1,4 @@
-# Refresh stars, languages, the activity strip, Teto's mood and her "latest push" line once a day,
-# and rebuild right away when the config, template or generator changes on main.
+# Refresh aggregate activity, Teto’s mood and her public interactions.
 name: teto daily
 
 on:
@@ -13,6 +12,10 @@ on:
       - teto/README.template.md
       - teto/build.py
       - teto/lib.py
+      - teto/fetch.py
+      - teto/interact.py
+      - teto/test_profile.py
+      - .github/workflows/teto-daily.yml
 
 concurrency:
   group: readme
@@ -28,6 +31,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -37,10 +42,11 @@ jobs:
 
       - run: pip install -r teto/requirements.txt
 
-      - name: Fetch numbers
+      - run: python teto/test_profile.py
+
+      - name: Refresh activity and Teto
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          LOGIN: ${{ github.repository_owner }}
         run: python teto/fetch.py
 
       - run: python teto/build.py
@@ -50,5 +56,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A README.md teto/data.json teto/state.json teto/guests assets/teto
-          git commit -m "teto: daily refresh" || exit 0
-          for i in 1 2 3; do git push && break; git pull --rebase; done
+          git diff --cached --quiet && exit 0
+          git commit -m "teto: daily refresh"
+          for i in 1 2; do git push && exit 0; git pull --rebase; done
+          git push
