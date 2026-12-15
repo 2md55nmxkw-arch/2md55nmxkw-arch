@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-5771ee6.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-3e48874.svg"><img src="./assets/teto/dialogue-dark-5771ee6.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / I'm on baguette duty. Feed me, poke me, or ask me for news! / One baguette at a time. That's how you get me to sing!"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-2198f0b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-f05035c.svg"><img src="./assets/teto/dialogue-dark-2198f0b.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 8 contributions in the seven days through 2026-12-15. I've been counting! / One baguette at a time. That's how you get me to sing!"></picture>
 </p>
 
 <p align="center">
@@ -31,6 +31,14 @@
   <br>
   <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 8 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-2dfe85e.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 8 baguettes"></picture></a>
   <a href="https://github.com/RATWareLua" title="@RATWareLua fed her"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-ratwarelua-dark-332062b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-ratwarelua-light-e59a962.svg"><img src="./assets/teto/guest-ratwarelua-dark-332062b.svg" height="38" alt="@RATWareLua fed her"></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-d24e673.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-b09c1f8.svg"><img src="./assets/teto/sep-activity-dark-d24e673.svg" width="100%" height="34" alt="Activity / 2026-12-15"></picture>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-3b3c862.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-efed402.svg"><img src="./assets/teto/activity-dark-3b3c862.svg" width="100%" height="66" alt="198 contributions over 12 weeks"></picture>
 </p>
 
 <p align="center">
