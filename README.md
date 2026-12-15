@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-969f5f9.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-b865a61.svg"><img src="./assets/teto/dialogue-dark-969f5f9.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 9 contributions in the seven days through 2026-12-15. I've been counting! / One baguette at a time. That's how you get me to sing!"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-95f7a7a.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-f08fd28.svg"><img src="./assets/teto/dialogue-dark-95f7a7a.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 11 contributions in the seven days through 2026-12-15. I've been counting! / One baguette at a time. That's how you get me to sing!"></picture>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-a2a4fc4.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-1bd5e67.svg"><img src="./assets/teto/activity-dark-a2a4fc4.svg" width="100%" height="66" alt="199 contributions over 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-2982086.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-454f7e2.svg"><img src="./assets/teto/activity-dark-2982086.svg" width="100%" height="66" alt="201 contributions over 12 weeks"></picture>
 </p>
 
 <p align="center">
