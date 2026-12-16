@@ -19,26 +19,26 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-95f7a7a.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-f08fd28.svg"><img src="./assets/teto/dialogue-dark-95f7a7a.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 11 contributions in the seven days through 2026-12-15. I've been counting! / One baguette at a time. That's how you get me to sing!"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-7b55654.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-71f734c.svg"><img src="./assets/teto/dialogue-dark-7b55654.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 11 contributions in the seven days through 2026-12-16. I've been counting! / 3 days without a baguette. I'm counting."></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-b7b7a81.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-b7b7a81.svg"><img src="./assets/teto/btn-feed-dark-b7b7a81.svg" height="32" alt="Feed her a baguette"></picture></a>
+  <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cfeed&body=%F0%9F%A5%96+A+baguette+for+Teto.%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-feed-dark-42492f9.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-feed-light-42492f9.svg"><img src="./assets/teto/btn-feed-dark-42492f9.svg" height="32" alt="Feed her a baguette"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cnews&body=Teto%2C+what%27s+new%3F%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-news-dark-9f92784.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-news-light-8446a60.svg"><img src="./assets/teto/btn-news-dark-9f92784.svg" height="32" alt="What's new?"></picture></a>
   <a href="https://github.com/2md55nmxkw-arch/2md55nmxkw-arch/issues/new?title=teto%7Cpoke&body=%2Apoke%2A%0A%0AJust+press+%2A%2ACreate%2A%2A.+Teto+answers+here+and+on+the+profile+in+about+a+minute.%0A%0APlease+don%27t+change+the+title."><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/btn-poke-dark-2051f74.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/btn-poke-light-76e2354.svg"><img src="./assets/teto/btn-poke-dark-2051f74.svg" height="32" alt="Poke"></picture></a>
   <br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-8a86233.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-2671582.svg"><img src="./assets/teto/counter-dark-8a86233.svg" width="100%" height="40" alt="9 baguettes so far · the last one came from @2md55nmxkw-arch; 16 more and she sings"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/counter-dark-50ff560.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/counter-light-6ca94bc.svg"><img src="./assets/teto/counter-dark-50ff560.svg" width="100%" height="40" alt="9 baguettes so far · she hasn't eaten for 3 days; 16 more and she sings"></picture>
   <br>
   <a href="https://github.com/2md55nmxkw-arch" title="@2md55nmxkw-arch has fed her the most: 8 baguettes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-2md55nmxkw-arch-light-2dfe85e.svg"><img src="./assets/teto/guest-2md55nmxkw-arch-dark-11196c2.svg" height="38" alt="@2md55nmxkw-arch has fed her the most: 8 baguettes"></picture></a>
   <a href="https://github.com/RATWareLua" title="@RATWareLua fed her"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/guest-ratwarelua-dark-332062b.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/guest-ratwarelua-light-e59a962.svg"><img src="./assets/teto/guest-ratwarelua-dark-332062b.svg" height="38" alt="@RATWareLua fed her"></picture></a>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-d24e673.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-b09c1f8.svg"><img src="./assets/teto/sep-activity-dark-d24e673.svg" width="100%" height="34" alt="Activity / 2026-12-15"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-a63e351.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-a3f09ec.svg"><img src="./assets/teto/sep-activity-dark-a63e351.svg" width="100%" height="34" alt="Activity / 2026-12-16"></picture>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-2982086.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-454f7e2.svg"><img src="./assets/teto/activity-dark-2982086.svg" width="100%" height="66" alt="201 contributions over 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-dbb7bde.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-bd474f5.svg"><img src="./assets/teto/activity-dark-dbb7bde.svg" width="100%" height="66" alt="201 contributions over 12 weeks"></picture>
 </p>
 
 <p align="center">
