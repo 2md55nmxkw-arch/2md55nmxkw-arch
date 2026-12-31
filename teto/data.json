@@ -1,8 +1,7 @@
 {
-  "through": "2026-12-30",
-  "week_contributions": 0,
+  "through": "2026-12-31",
+  "week_contributions": 2,
   "activity": [
-    0,
     0,
     0,
     0,
@@ -85,6 +84,7 @@
     0,
     0,
     0,
-    0
+    1,
+    1
   ]
 }
