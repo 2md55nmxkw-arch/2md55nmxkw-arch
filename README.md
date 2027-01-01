@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-8faf008.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-65f95aa.svg"><img src="./assets/teto/dialogue-dark-8faf008.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 2 contributions in the seven days through 2026-12-31. I've been counting! / 10 baguettes! I'm framing this one, @2md55nmxkw-arch."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-d532801.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-ed85e7b.svg"><img src="./assets/teto/dialogue-dark-d532801.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 3 contributions in the seven days through 2027-01-01. I've been counting! / 10 baguettes! I'm framing this one, @2md55nmxkw-arch."></picture>
 </p>
 
 <p align="center">
@@ -34,11 +34,11 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-61295cd.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-524b2fe.svg"><img src="./assets/teto/sep-activity-dark-61295cd.svg" width="100%" height="34" alt="Activity / 2026-12-31"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-5f38e16.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-e2741b8.svg"><img src="./assets/teto/sep-activity-dark-5f38e16.svg" width="100%" height="34" alt="Activity / 2027-01-01"></picture>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-6eba0af.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-ebacb4a.svg"><img src="./assets/teto/activity-dark-6eba0af.svg" width="100%" height="66" alt="203 contributions over 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-f565e74.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-2f25fe8.svg"><img src="./assets/teto/activity-dark-f565e74.svg" width="100%" height="66" alt="204 contributions over 12 weeks"></picture>
 </p>
 
 <p align="center">
