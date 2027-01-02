@@ -11,15 +11,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-happy-light-static.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-happy-static.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-teto-happy-light.webp">
-    <img src="./assets/teto/banner-teto-happy.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, interaction cards floating around her, sparkling: she has just been fed">
+    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-light-static.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/teto/banner-teto-static.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/teto/banner-teto-light.webp">
+    <img src="./assets/teto/banner-teto.webp" width="100%" alt="Kasane Teto pressed against the glass of your screen, interaction cards floating around her">
   </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-d532801.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-ed85e7b.svg"><img src="./assets/teto/dialogue-dark-d532801.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 3 contributions in the seven days through 2027-01-01. I've been counting! / 10 baguettes! I'm framing this one, @2md55nmxkw-arch."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/dialogue-dark-6ff45e2.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/dialogue-light-8df8685.svg"><img src="./assets/teto/dialogue-dark-6ff45e2.svg" width="100%" height="105" alt="This is 2md55.arch. They take games and runtimes apart, then build the tools they wished they had. / 3 contributions in the seven days through 2027-01-02. I've been counting! / One baguette at a time. That's how you get me to sing!"></picture>
 </p>
 
 <p align="center">
@@ -34,11 +34,11 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-5f38e16.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-e2741b8.svg"><img src="./assets/teto/sep-activity-dark-5f38e16.svg" width="100%" height="34" alt="Activity / 2027-01-01"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/sep-activity-dark-4d63b79.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/sep-activity-light-8d80fe1.svg"><img src="./assets/teto/sep-activity-dark-4d63b79.svg" width="100%" height="34" alt="Activity / 2027-01-02"></picture>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-f565e74.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-2f25fe8.svg"><img src="./assets/teto/activity-dark-f565e74.svg" width="100%" height="66" alt="204 contributions over 12 weeks"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/teto/activity-dark-582f55f.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/teto/activity-light-2950a5f.svg"><img src="./assets/teto/activity-dark-582f55f.svg" width="100%" height="66" alt="204 contributions over 12 weeks"></picture>
 </p>
 
 <p align="center">
